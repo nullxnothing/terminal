@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nullxnothing/terminal",
+  "title": "Terminal",
+  "description": "Local Solana memecoin research, rug checks, LARP evidence, and holder analysis over MCP.",
+  "repository": {
+    "url": "https://github.com/nullxnothing/terminal",
+    "source": "github"
+  },
+  "websiteUrl": "https://theterminal.tech",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "theterminal",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

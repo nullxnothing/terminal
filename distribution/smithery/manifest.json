@@ -1,0 +1,51 @@
+{
+  "manifest_version": "0.3",
+  "name": "terminal",
+  "display_name": "Terminal",
+  "version": "0.2.0",
+  "description": "Local Solana memecoin research, rug checks, LARP evidence, and holder analysis over MCP.",
+  "long_description": "Terminal exposes 36 MCP tools for Solana memecoin research: token dossiers, holder analysis, security and rug checks, mechanical LARP evidence, candles, trades, knowledge resources, and bounded app navigation. Market and web reads use public or user-configured sources and report missing data as unavailable. MCP actions cannot arm, sign, confirm, or send a trade, raise a signer cap, or change the keypress confirmation gate. The source is AGPL-3.0-only.",
+  "author": {
+    "name": "terminal",
+    "url": "https://github.com/nullxnothing/terminal"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nullxnothing/terminal.git"
+  },
+  "homepage": "https://github.com/nullxnothing/terminal",
+  "documentation": "https://github.com/nullxnothing/terminal#use-it-from-claude-or-codex",
+  "support": "https://github.com/nullxnothing/terminal/issues",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "solana",
+    "memecoin",
+    "rug-check",
+    "larp",
+    "holder-analysis",
+    "read-only",
+    "local"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "server/dist/packages/mcp/bin/dexterm-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/dist/packages/mcp/bin/dexterm-mcp.mjs"
+      ]
+    }
+  },
+  "tools_generated": false,
+  "prompts_generated": false,
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=22.18"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "terminal": {
+      "command": "npx",
+      "args": ["-y", "--package=theterminal", "terminal", "mcp"]
+    }
+  }
+}
