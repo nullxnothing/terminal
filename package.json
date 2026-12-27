@@ -18,8 +18,8 @@
     "dexterm": "node packages/cli/bin/dexterm.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
     "typescript-parser": "npm:typescript@6.0.3"
   }
 }
